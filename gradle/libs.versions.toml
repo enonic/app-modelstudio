@@ -2,7 +2,7 @@
 lib-admin-ui = "5.2.1"
 lib-asset = "2.1.0"
 lib-graphql = "3.1.0"
-lib-mustache = "3.0.0"
+lib-mustache = "3.1.0"
 
 [libraries]
 lib-admin-ui = { module = "com.enonic.lib:lib-admin-ui", version.ref = "lib-admin-ui" }
